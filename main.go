@@ -3,13 +3,13 @@ package main
 import (
 	"log"
 
-	"derekgarnett.com/aoc/2026/dustyShed"
+	"derekgarnett.com/aoc/2026/fulminatingFarmland"
 )
 
 func init() {
 }
 
 func main() {
-	ids := dustyShed.GetIds(true)
-	log.Println(ids)
+	fulminatingFarmland.RearrangeInput()
+	log.Println(fulminatingFarmland.GetDistance())
 }
